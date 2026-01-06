@@ -1,0 +1,85 @@
+body {
+  padding-top: 70px;
+}
+
+.hero-section {
+  height: 100vh;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+}
+
+.section-padding {
+  padding: 80px 0;
+}
+
+.card {
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.skill-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.skill-card i {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.skill-card p {
+  font-weight: 600;
+  margin: 0;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+/* Glossy Background */
+.glossy-bg {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Glass Card */
+.about-glass {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px;
+  color: #fff;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* Text Enhancement */
+.about-glass h2 {
+  font-weight: 700;
+}
+
+.about-glass p {
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+/* Glass List Styling */
+.glass-list .list-group-item {
+  background: transparent;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Mobile Optimization */
+@media (max-width: 768px) {
+  .about-glass {
+    padding: 25px;
+  }
+}
